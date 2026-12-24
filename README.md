@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://rrbofficial.com">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
   </a>
   <a href="https://play.google.com/store/apps/dev?id=7820001253688402806">
     <img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play"/>
@@ -28,6 +28,9 @@
   </a>
   <a href="https://leetcode.com/u/rohitbalage/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="https://www.tensortonic.com/profile/thatcomputerboy26">
+    <img src="https://img.shields.io/badge/TensorTonic-7C3AED?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorTonic"/>
   </a>
 </div>
 
@@ -55,7 +58,7 @@
 
 I am an AI/ML enthusiast, Mobile Application Developer, Software Engineer, and Content Creator passionate about building intelligent, innovative, and user-centric digital products.
 
-My journey in Computer Science began in 2015. I earned my Bachelor's degree from the [Government College of Engineering, Amravati](https://www.gcoea.ac.in/) in 2019 and completed my Master's degree in Computer Science at [Cleveland State University](https://www.csuohio.edu/) in 2023.
+My journey in Computer Science began in 2015. I earned my Bachelor's degree from the [Government College of Engineering, Amravati](https://gcoea.ac.in/) in 2019 and completed my Master's degree in Computer Science at [Cleveland State University](https://www.csuohio.edu/) in 2023.
 
 I independently design, develop, and publish mobile applications under **Rstar Apps**, with a portfolio of **30+ applications published on Google Play**.
 
@@ -69,7 +72,31 @@ My interests span Artificial Intelligence, Machine Learning, Computer Vision, Au
 - 🏗️ Passionate about clean architecture and scalable software systems.
 - 💡 Transforming ideas into real-world digital products.
 - 🚀 Constantly learning, experimenting, and building.
-- 🌐 Explore my portfolio at [rrbofficial.com](https://rrbofficial.com).
+- 🌐 Visit my website at [rrbofficial.com](https://rrbofficial.com).
+
+<!-- ==================== MY PERSONAL APP ==================== -->
+
+---
+
+## 📲 My Personal App
+
+<div align="center">
+
+  <h2>Rohit Balage — Official App</h2>
+
+  <p>Explore my official Android application, available on Google Play.</p>
+
+  <a href="https://play.google.com/store/apps/details?id=com.rrbofficial.rohitbalage">
+    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="220"/>
+  </a>
+
+  <br/>
+
+  <a href="https://rrbofficial.com">
+    <img src="https://img.shields.io/badge/Visit_My_Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Website"/>
+  </a>
+
+</div>
 
 <!-- ==================== INDEPENDENT DEVELOPMENT ==================== -->
 
@@ -240,7 +267,7 @@ My application portfolio spans multiple technology domains:
 | Degree | University | Year |
 |---|---|---|
 | Master of Science in Computer Science | [Cleveland State University, USA](https://www.csuohio.edu/) | 2023 |
-| Bachelor of Engineering in Computer Science | [Government College of Engineering, Amravati, India](https://www.gcoea.ac.in/) | 2019 |
+| Bachelor of Engineering in Computer Science | [Government College of Engineering, Amravati, India](https://gcoea.ac.in/) | 2019 |
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
@@ -269,7 +296,7 @@ My application portfolio spans multiple technology domains:
 
 ---
 
-## 🐍 GitHub Contribution Snake
+## 🐍 GitHub Contribution
 
 <div align="center">
   <picture>
