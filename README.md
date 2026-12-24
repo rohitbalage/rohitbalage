@@ -60,17 +60,6 @@ Genius  is the platform for MBA/MS and other aptitude exams.
 </details>
 
 
-
-#
-
-
-### 📺 Latest YouTube Videos
-
-<!-- BEGIN YOUTUBE-CARDS -->
-[![How the Internet Works](https://ytcards.demolab.com/?id=HY0kBtvFyEY&t=479s&title=How+The+Internet+Works+?&lang=en&timestamp=1707836432&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=395 "The Data Structure You Use Matters a Lot")](https://www.youtube.com/watch?v=HY0kBtvFyEY&t=479s)
-[![That's the introductio](https://ytcards.demolab.com/?id=D4DxzXAZmSM&title=The+Computer+Man+Introduction&lang=en&timestamp=1707058821&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=32 "Top Paying Companies for Software Engineers")](https://www.youtube.com/watch?v=cIvduLKs5uY)
-<!-- END YOUTUBE-CARDS -->
-
 <p align="left">
   <a href="https://www.youtube.com/channel/UCTyeaMVNFPPz30hv6niR-Gg">
     <img alt="youtube subscribers" title="Subscribe to my YouTube channel" src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCTyeaMVNFPPz30hv6niR-Gg?color=%23E05D44&label=SUBSCRIBE&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"/>
@@ -136,9 +125,16 @@ I am an Mobile App Developer <img src="https://media.giphy.com/media/7nXBJW6aiB1
 ---
 
 ### :fire: My Stats :
+
 [![Leetcode Stats](https://leetcard.jacoblin.cool/rohitbalage?theme=dark)](https://leetcode.com/thecomputerman)
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohitbalage&theme=2077)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohitbalage/HarshadaPatilS/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/rohitbalage//output/github-snake.svg" />
+</picture>
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=rohitbalage&theme=merko&background=000000)](https://git.io/streak-stats)
 
@@ -159,12 +155,12 @@ I am an Mobile App Developer <img src="https://media.giphy.com/media/7nXBJW6aiB1
 
 <p align="center">
   <!-- Additional links and rights -->
-  © 2024 Rohit Balage. All Rights Reserved.
+  © 2027 Rohit Balage. All Rights Reserved.
 </p>
 
 *"
-For what it’s worth: it’s never too late or, in my case, too early. to be whoever you want to be. There’s no time limit, stop whenever you want. You can change or stay the same, there are no rules to this thing. We can make the best or the worst of it. I hope you make the best of it. And I hope you see things that startle you. I hope you feel things you never felt before. I hope you meet people with a different point of view. I hope you live a life you’re proud of. If you find that you’re not, I hope you have the courage to start all over again.
-"* - _Francis Scott Fitzgerald_
+The moving man always meets his luck!
+"* 
 
 
 <a href="https://freeimage.host/"><img src="https://iili.io/JV1mgvR.gif" alt="JV1mgvR.gif" width =1400 border="0"></a>
@@ -178,5 +174,5 @@ For what it’s worth: it’s never too late or, in my case, too early. to be wh
 [CSU]: https://www.csuohio.edu/
 [IELTS]: https://www.instagram.com/your.ieltsvocabulary/
 [GENIUS]: https://www.instagram.com/cognitive.genius/
-[RSTAR]: https://www.instagram.com/computerscienceprojects.rrb/
+[RSTAR]: https://play.google.com/store/apps/dev?id=7820001253688402806
 [Reply]: https://www.reply.com/en
