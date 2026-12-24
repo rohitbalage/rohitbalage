@@ -130,6 +130,7 @@ I am an Mobile App Developer <img src="https://media.giphy.com/media/7nXBJW6aiB1
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohitbalage&theme=2077)
 
+[![](https://visitcount.itsvg.in/api?id=HarshadaPatilS&icon=0&color=0)](https://visitcount.itsvg.in)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohitbalage/HarshadaPatilS/output/github-snake.svg" />
@@ -158,13 +159,14 @@ I am an Mobile App Developer <img src="https://media.giphy.com/media/7nXBJW6aiB1
   © 2027 Rohit Balage. All Rights Reserved.
 </p>
 
-*"
-The moving man always meets his luck!
-"* 
-
 
 <a href="https://freeimage.host/"><img src="https://iili.io/JV1mgvR.gif" alt="JV1mgvR.gif" width =1400 border="0"></a>
 
+<p align="center">
+*"
+The moving man always meets his luck! 🏃🏅🥇
+"* 
+</p>
 
   <!-- Variable declaration here-->
   
