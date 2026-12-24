@@ -130,12 +130,21 @@ I am an Mobile App Developer <img src="https://media.giphy.com/media/7nXBJW6aiB1
 
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohitbalage&theme=2077)
 
-[![](https://visitcount.itsvg.in/api?id=rohitbalage&icon=0&color=0)](https://visitcount.itsvg.in)
+
+---
+
+## 🐍 GitHub Contribution Snake
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohitbalage/HarshadaPatilS/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/rohitbalage//output/github-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake.svg" />
 </picture>
+
+---
+
+[![](https://visitcount.itsvg.in/api?id=rohitbalage&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=rohitbalage&theme=merko&background=000000)](https://git.io/streak-stats)
 
