@@ -1,183 +1,338 @@
-[comment]: <> (Header)
 
-<div id="header" align="center">
+<!-- ==================== HEADER ==================== -->
+
+<div align="center">
   <img src="https://media.giphy.com/media/dU5bZwFmWnxDgpMNf3/giphy.gif" width="200"/>
 </div>
 
-<div id="badges" align="center">
+<h1 align="center">Rohit Balage</h1>
+
+<h3 align="center">
+  AI-ML Engineer | App Developer | Content Creator
+</h3>
+
+<!-- ==================== SOCIAL BADGES ==================== -->
+
+<div align="center">
   <a href="https://www.linkedin.com/in/rohitbalage/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.youtube.com/channel/UCTyeaMVNFPPz30hv6niR-Gg">
-    <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://rrbofficial.com">
-     <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=dev.to&logoColor=white" alt="Website">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://play.google.com/store/apps/dev?id=7820001253688402806">
+    <img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play"/>
+  </a>
+  <a href="https://rohitbalage.medium.com/">
+    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+  </a>
+  <a href="https://leetcode.com/u/rohitbalage/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
 </div>
-<div  id ="counts" align="center">
-<img src="https://komarev.com/ghpvc/?username=your-github-rohitbalage&style=flat-square&color=blue" alt=""/>
+
+<br/>
+
+<!-- ==================== PROFILE VIEWS ==================== -->
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=rohitbalage&style=for-the-badge&color=brightgreen&label=PROFILE+VIEWS" alt="Profile Views"/>
 </div>
+
+<br/>
+
+<!-- ==================== CODING GIF ==================== -->
 
 <div align="center">
   <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
 </div>
 
-[comment]: <> (My Introduction)
+<!-- ==================== ABOUT ME ==================== -->
 
-# 🧗🏻 Rohit Balage
+---
 
-**`The Computerman | App Developer | Video Creator | Software Development`**
+## 👨🏻‍💻 About Me
 
-I started my journey back in 2015 as a native Computer Science Student.  I completed my Bachelor's degree from [Government College of Engineering Amravati][GCOEA] in 2019. I have completed my MS in Computer Science from  I [Cleveland State University][CSU] in 2023.  I have a youtube channel 'The Computerman' please find my YouTube channel "[The Computerman][youtube]"  regarding Computer Science tutorials.
+I am an AI/ML enthusiast, Mobile Application Developer, Software Engineer, and Content Creator passionate about building intelligent, innovative, and user-centric digital products.
 
-#
+My journey in Computer Science began in 2015. I earned my Bachelor's degree from the [Government College of Engineering, Amravati](https://www.gcoea.ac.in/) in 2019 and completed my Master's degree in Computer Science at [Cleveland State University](https://www.csuohio.edu/) in 2023.
 
+I independently design, develop, and publish mobile applications under **Rstar Apps**, with a portfolio of **30+ applications published on Google Play**.
+
+My interests span Artificial Intelligence, Machine Learning, Computer Vision, Augmented Reality, Mobile Engineering, Software Architecture, and emerging technologies.
+
+- 🧠 Exploring Artificial Intelligence and Machine Learning.
+- 📱 Building intelligent native and cross-platform mobile applications.
+- 👁️ Experimenting with Computer Vision and on-device AI.
+- 🥽 Developing Augmented Reality and interactive 3D experiences.
+- 🎬 Creating educational and technical content.
+- 🏗️ Passionate about clean architecture and scalable software systems.
+- 💡 Transforming ideas into real-world digital products.
+- 🚀 Constantly learning, experimenting, and building.
+- 🌐 Explore my portfolio at [rrbofficial.com](https://rrbofficial.com).
+
+<!-- ==================== INDEPENDENT DEVELOPMENT ==================== -->
+
+---
+
+## 🚀 Independent Development
+
+### Rstar Apps
+
+**Rstar Apps** is an independent mobile application development initiative focused on creating practical, intelligent, innovative, and accessible digital products.
+
+My application portfolio spans multiple technology domains:
+
+| Category | Areas of Development |
+|---|---|
+| 🧠 Artificial Intelligence | AI-powered recognition and classification |
+| 🤖 Machine Learning | Image classification and on-device inference |
+| 👁️ Computer Vision | Object recognition and image analysis |
+| 🥽 Augmented Reality | Interactive 3D models and immersive AR experiences |
+| 📋 Productivity | Document management and everyday utilities |
+| 🛡️ Security | Privacy and device security tools |
+| 🎓 Education | Programming, science, and interactive learning |
+| 📡 Sensors & Diagnostics | Smartphone sensors and hardware diagnostics |
+| 🏃 Health & Fitness | Activity tracking and wellness utilities |
+| ⚙️ Utility Applications | Practical tools for everyday challenges |
+
+<div align="center">
+  <a href="https://play.google.com/store/apps/dev?id=7820001253688402806">
+    <img src="https://img.shields.io/badge/Explore_30%2B_Applications-Google_Play-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Rstar Apps"/>
+  </a>
+</div>
+
+<!-- ==================== CONTENT CREATION ==================== -->
+
+---
+
+## 🎨 Content Creation & Digital Initiatives
 
 <details>
-  <summary><b>I am the creator behind these accounts</b></summary>
+  <summary><b>Explore my digital initiatives</b></summary>
 
-  [The Computerman][youtube]
+  <br/>
 
-  The Computerman depicts videos related to computer science. this section will be updated soon....
+  <h3>The Computerman</h3>
 
-  [IELTS Vocabulary][IELTS]
+  An educational initiative focused on computer science, programming, software development, and emerging technologies.
 
-  IELTS Vocabulary is a platform dedicated to English language learners, It depicts the vocabulary for exams like IELTS and TOEFL. 
-  this section will be updated soon.
+  <a href="https://www.youtube.com/@iamrrb">Explore My YouTube Channel</a>
 
-[Genius for Genises][GENIUS]
+  <h3>IELTS Vocabulary</h3>
 
-Genius  is the platform for MBA/MS and other aptitude exams.
+  An educational platform dedicated to English vocabulary and language learning for IELTS and TOEFL aspirants.
 
-[Rstar Apps][RSTAR]
+  <a href="https://www.instagram.com/your.ieltsvocabulary/">Explore IELTS Vocabulary</a>
 
-  The Rstar app is a marketplace for apps. 
-  this section will be updated soon.
+  <h3>Cognitive Genius</h3>
 
-  
+  An educational initiative focused on aptitude, logical reasoning, analytical thinking, and competitive examination preparation.
+
+  <a href="https://www.instagram.com/cognitive.genius/">Explore Cognitive Genius</a>
+
+  <h3>Rstar Apps</h3>
+
+  A collection of independently developed mobile applications across Artificial Intelligence, Machine Learning, Augmented Reality, productivity, education, and utilities.
+
+  <a href="https://play.google.com/store/apps/dev?id=7820001253688402806">Explore Rstar Apps</a>
 
 </details>
 
-
-<p align="left">
-  <a href="https://www.youtube.com/channel/UCTyeaMVNFPPz30hv6niR-Gg">
-    <img alt="youtube subscribers" title="Subscribe to my YouTube channel" src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCTyeaMVNFPPz30hv6niR-Gg?color=%23E05D44&label=SUBSCRIBE&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"/>
-  </a>
-  <a href="https://www.youtube.com/channel/UCTyeaMVNFPPz30hv6niR-Gg">
-    <img alt="youtube views" title="YouTube views" src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCTyeaMVNFPPz30hv6niR-Gg?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"/>
-  </a>
-  <a href="https://www.youtube.com/c/fknight?sub_confirmation=1">
-    <img src="https://custom-icon-badges.demolab.com/badge/-Subscribe%20For%20More-red?style=for-the-badge&logo=video&logoColor=white"/>
-  </a>
-</p>
-
-      
-#
-
-### My website, Technical blogs, and Coding forums:
-
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://rohitbalage.medium.com/)
-[![Leet code](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/rohitbalage/)
-[![play store](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/dev?id=7820001253688402806)
-
-
-  
----
-
-### :man_technologist: About Me :
-I am an Mobile App Developer <img src="https://media.giphy.com/media/7nXBJW6aiB1Zd6MMcv/giphy.gif" width="30"> currently working for [Reply][Reply]  in Detroit Michigan, USA.
-
-- :telescope: I graduated M.S. in Computer Science from Cleveland State University.
-
-- :seedling: Exploring Technical Content Writing, software development, and problem-solving.
-
-- :zap: In my free time, I read technical articles and learn new tools.
-
-- :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-rohitbalage-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/rohitbalage/)
-
+<!-- ==================== TECHNOLOGY STACK ==================== -->
 
 ---
 
-### :hammer_and_wrench: Languages and Tools :
+## 🛠️ Languages & Technologies
 
-<div>
-   
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Spring" alt="Spring" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/android/android-original-wordmark.svg" title="Redux" alt="Redux " width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="Redux" alt="Redux " width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/photoshop/photoshop-line.svg" title="Photoshop"  alt="Gatsby" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="60" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="60" height="60"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="AWS" alt="AWS" width="60" height="60"/>&nbsp;
+### 💻 Programming Languages
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,python,cpp,js,dart&theme=dark" alt="Programming Languages"/>
+</div>
+
+### 📱 Mobile Application Development
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,flutter,react,gradle&theme=dark" alt="Mobile Application Development"/>
+</div>
+
+<br/>
+
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![MVVM](https://img.shields.io/badge/MVVM-000000?style=for-the-badge)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-000000?style=for-the-badge)
+![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Dagger Hilt](https://img.shields.io/badge/Dagger_Hilt-4285F4?style=for-the-badge)
+![Room](https://img.shields.io/badge/Room_Database-3DDC84?style=for-the-badge)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### 🧠 Artificial Intelligence & Machine Learning
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv&theme=dark" alt="Artificial Intelligence and Machine Learning"/>
+</div>
+
+<br/>
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![LiteRT](https://img.shields.io/badge/LiteRT-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![ML Kit](https://img.shields.io/badge/Google_ML_Kit-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-000000?style=for-the-badge)
+![On Device AI](https://img.shields.io/badge/On_Device_AI-1ADA3A?style=for-the-badge&logoColor=black)
+![Image Classification](https://img.shields.io/badge/Image_Classification-7952B3?style=for-the-badge)
+
+### 🥽 Augmented Reality & 3D
+
+![ARCore](https://img.shields.io/badge/ARCore-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![SceneView](https://img.shields.io/badge/SceneView-000000?style=for-the-badge)
+![Filament](https://img.shields.io/badge/Google_Filament-4285F4?style=for-the-badge)
+![GLTF](https://img.shields.io/badge/glTF-87C540?style=for-the-badge&logoColor=white)
+![3D Rendering](https://img.shields.io/badge/3D_Rendering-FF6F00?style=for-the-badge)
+
+### ☁️ Backend, Cloud & Databases
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=firebase,aws,nodejs,mysql,sqlite,graphql&theme=dark" alt="Backend Cloud and Databases"/>
+</div>
+
+<br/>
+
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firebase Storage](https://img.shields.io/badge/Firebase_Storage-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+### 🌐 Web Development
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" alt="Web Development"/>
+</div>
+
+### ⚙️ Development Tools & DevOps
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins,postman,vscode,idea&theme=dark" alt="Development Tools"/>
+</div>
+
+<br/>
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-000000?style=for-the-badge)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile-0052CC?style=for-the-badge)
+
+### 🎨 Design & Content Creation
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=ps,pr,ae,figma&theme=dark" alt="Design and Content Creation"/>
+</div>
+
+<!-- ==================== EDUCATION ==================== -->
+
+---
+
+## 🎓 Education
+
+| Degree | University | Year |
+|---|---|---|
+| Master of Science in Computer Science | [Cleveland State University, USA](https://www.csuohio.edu/) | 2023 |
+| Bachelor of Engineering in Computer Science | [Government College of Engineering, Amravati, India](https://www.gcoea.ac.in/) | 2019 |
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohitbalage&theme=2077" alt="GitHub Profile Summary" width="100%"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rohitbalage&show_icons=true&theme=merko&hide_border=true&bg_color=000000" alt="GitHub Statistics" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitbalage&layout=compact&theme=merko&hide_border=true&bg_color=000000" alt="Top Languages" width="40%"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=rohitbalage&theme=merko&hide_border=true&background=000000" alt="GitHub Streak"/>
+</div>
+
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
+---
+
+## 🐍 GitHub Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake.svg"/>
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake.svg"/>
+  </picture>
+</div>
+
+<!-- ==================== LEETCODE ==================== -->
+
+---
+
+## 🧩 Problem Solving
+
+<div align="center">
+  <a href="https://leetcode.com/u/rohitbalage/">
+    <img src="https://leetcard.jacoblin.cool/rohitbalage?theme=dark&font=Ubuntu&ext=heatmap" alt="LeetCode Statistics"/>
+  </a>
+</div>
+
+<!-- ==================== BEYOND THE CODE ==================== -->
+
+---
+
+## 🌍 Beyond the Code
+
+<div align="center">
+  <a href="https://rrbofficial.com/activities">
+    <img src="https://img.shields.io/badge/Beyond_The_Code-1ADA3A?style=for-the-badge&logo=googleearth&logoColor=black" alt="Beyond the Code"/>
+  </a>
+</div>
+
+<!-- ==================== SUPPORT ==================== -->
+
+---
+
+<div align="center">
+
+  <h3>☕ Support My Work</h3>
+
+  <p>If you find my projects useful, consider supporting my work.</p>
+
+  <a href="https://ko-fi.com/rohitbalage">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"/>
+  </a>
 
 </div>
 
+<!-- ==================== FOOTER ==================== -->
 
 ---
 
-### :fire: My Stats :
+<div align="center">
 
-[![Leetcode Stats](https://leetcard.jacoblin.cool/rohitbalage?theme=dark)](https://leetcode.com/thecomputerman)
+  <p>© 2027 Rohit Balage. All Rights Reserved.</p>
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rohitbalage&theme=2077)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rohitbalage/rohitbalage/output/github-snake.svg" />
-</picture>
-
-
-[![](https://visitcount.itsvg.in/api?id=rohitbalage&icon=0&color=0)](https://visitcount.itsvg.in)
-
-
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=rohitbalage&theme=merko&background=000000)](https://git.io/streak-stats)
-
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rohitbalage&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
-
-#
----
-
-
- <p align="center">
-☕ If you like what I do, buy me a coffee 
-   <p align="center">
-  <a href="https://ko-fi.com/rohitbalage">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee">
+  <a href="https://freeimage.host/">
+    <img src="https://iili.io/JV1mgvR.gif" alt="Footer Animation" width="100%"/>
   </a>
-</p>
 
-<p align="center">
-  <!-- Additional links and rights -->
-  © 2027 Rohit Balage. All Rights Reserved.
-</p>
+  <h3>
+    <i>"The harder I work, the luckier I get."</i>
+  </h3>
 
-
-<a href="https://freeimage.host/"><img src="https://iili.io/JV1mgvR.gif" alt="JV1mgvR.gif" width =1400 border="0"></a>
-
-<p align="center">
-*"
-The moving man always meets his luck! 🏃🏅🥇
-"* 
-</p>
-
-  <!-- Variable declaration here-->
-  
-[website]: https://fkcodes.com
-[youtube]: https://youtube.com/fknight
-[GCOEA]:https://www.gcoea.ac.in/
-[CSU]: https://www.csuohio.edu/
-[IELTS]: https://www.instagram.com/your.ieltsvocabulary/
-[GENIUS]: https://www.instagram.com/cognitive.genius/
-[RSTAR]: https://play.google.com/store/apps/dev?id=7820001253688402806
-[Reply]: https://www.reply.com/en
+</div>
